@@ -23,7 +23,8 @@ To generate the POM file do the steps below.
 * test
 * package
 
-<img width="292" alt="image" src="https://github.com/user-attachments/assets/372a82ae-f0a4-4f1a-84be-ebe288ffde54" />
+<img width="292" alt="image" src="https://github.com/user-attachments/assets/372a82ae-f0a4-4f1a-84be-ebe288ffde54" />![Flogo POM Gif](https://github.com/user-attachments/assets/9029d5f3-a3a6-4501-ac2b-3bf5efda041e)
+
 
 
 
