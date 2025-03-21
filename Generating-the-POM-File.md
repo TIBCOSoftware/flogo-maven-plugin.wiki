@@ -16,7 +16,7 @@ To generate the POM file do the steps below.
 
 4. This will generate the POM file in the same directory and at the same level at the Flogo App.
 
-5. To run the maven goalds open the Terminal from this folder. 
+5. To run the maven goals open the Terminal from this folder. 
 
 6. You can now run the Maven commands below from the Command line.
 * build
