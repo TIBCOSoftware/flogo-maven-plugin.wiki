@@ -1,1 +1,0 @@
-# Supported Properties for Flogo Maven Plugin
