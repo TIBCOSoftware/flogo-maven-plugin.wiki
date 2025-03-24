@@ -23,9 +23,9 @@ If you are a developer using Flogo VSCode Extension, then the pom.xml file will 
 
 Once you move the CI-CD space the Flogo VSCode Extension is no longer available. In this case you need to Flogo VSCode Extension file (.vsix) file to do the builds. For this 
 
-1. Download the vsix file, as per your Operating System on your CI-CD system. This is the same file type which you used to install the extension in your VS Code.
+1. Download the vsix file as per your Operating System of your CI-CD system. 
  
-2. Copy the absolute path to this vsix file and update this copied path in the the pom.xml flogoVSCodeExtensionPath property. 
+2. Copy the absolute path to this vsix file and update this copied path in the the pom.xml **flogoVSCodeExtensionPath** property. 
 Note : You can alternatively pass the path using the -D flag as well. 
 
 3. Now the Flogo Maven plugin will use this vsix file to create the Flogo App builds.
