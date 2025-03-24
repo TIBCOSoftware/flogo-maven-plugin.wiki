@@ -19,11 +19,17 @@ If your project has two test suites TestSuite1 and TestSuite2 and you want to ru
 mvn test -DselectiveTestSuites=TestSuite1
 
 # Working with Maven plug-in on build Systems
-If you are a developer using Flogo VSCode Extension then the pom.xml file will take the flogoVSCodeExtensionPath automatically. No need to do any additional configurations. The Maven commands will work as-is
+If you are a developer using Flogo VSCode Extension, then the pom.xml file will take the flogoVSCodeExtensionPath value automatically. No need to do any additional configurations. The Maven commands will work as-is.
 
-Once you move the CI-CD space the Flogo VSCode Extension is no longer available. In this case you need to Flogo VSCode Extension file (.vsix) file. This is the same file which you used to install the extension in your VS Code. As per your operating system select the appropriate flavor (Mac/Linux/Windows) file. Copy the path to this file and update the pom.xml flogoVSCodeExtensionPath property with path to this file. You can alternatively pass the path using the -D flag as well. Now the Flogo Maven plugin will use this vsix file to create the Flogo App builds.
+Once you move the CI-CD space the Flogo VSCode Extension is no longer available. In this case you need to Flogo VSCode Extension file (.vsix) file to do the builds. For this 
 
-Also see,
+1. Download the vsix file, as per your Operating System on your CI-CD system. This is the same file type which you used to install the extension in your VS Code.
+ 
+2. Copy the absolute path to this vsix file and update this copied path in the the pom.xml flogoVSCodeExtensionPath property. 
+Note : You can alternatively pass the path using the -D flag as well. 
+
+3. Now the Flogo Maven plugin will use this vsix file to create the Flogo App builds.
+
 
 
 
