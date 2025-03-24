@@ -34,11 +34,9 @@ Once you move to CI/CD pipelines, the Flogo VSCode Extension file (.vsix) file m
  
 2. Either update the value of **flogoVSCodeExtensionPath** property in application pom.xml to path of downloaded __.vsix__ file or pass the path using the -D flag. 
 
-e.g.
-
-mvn compile __-DflogoVSCodeExtensionPath=/home/build/flogo-vscode-linux-x64-1.2.0-836.vsix__
-
-The Flogo Maven plugin will use this .vsix file to create the Flogo App builds.
+    e.g.  `mvn compile -DflogoVSCodeExtensionPath=/home/build/flogo-vscode-linux-x64-1.2.0-836.vsix`
+    
+    In above case, plugin will use provided __.vsix__ file for the app build.
 
 
 
