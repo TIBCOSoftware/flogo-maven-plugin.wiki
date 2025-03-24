@@ -30,7 +30,7 @@ There is no additional configuration required. The Maven commands will work as-i
 
 Once you move to CI/CD pipelines, the Flogo VSCode Extension file (.vsix) file must be available on the build system. This is the same file that you use for installing the Flogo extension in your VS Code. 
 
-1. Download the __.vsix__ file as per your Operating System of your CI/CD pipeline. 
+1. Download the appropriate __.vsix__ file as per Operating System of your CI/CD pipeline
  
 2. Either update the value of **flogoVSCodeExtensionPath** property in application pom.xml to path of downloaded __.vsix__ file or pass the path using the -D flag. 
 
