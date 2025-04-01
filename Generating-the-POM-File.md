@@ -1,7 +1,7 @@
 # Generating the POM File
 
 The Flogo Maven plugin uses a custom Maven plugin to run the  build, tests and packaging for Flogo® apps.
-This requires a custom a custom POM file needs to be generated with the flogo maven plugin.
+This requires a custom POM file needs to be generated with the flogo maven plugin.
 
 Creating this file manually can be error prone so to enable the users to generate this POM file, the TIBCO Flogo® Extension for Visual Studio Code provides a context menu to generate the POM file. **This option is supported in TIBCO Flogo® Extension for Visual Studio Code version _1.2.0_ and above.**
 
