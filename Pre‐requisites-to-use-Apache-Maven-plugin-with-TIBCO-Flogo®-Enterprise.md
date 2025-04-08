@@ -1,0 +1,4 @@
+Below pre-requisites are required in order to use Apache Maven plugin with TIBCO Flogo® Enterprise
+1. Install JAVA, set JAVA_HOME path environment variable to point to the JDK installation directory and update the path with Java Executable. Confirm java version by running command java -version
+2. Maven (3.6.x and above) should be installed on the Machine. M2_HOME should be set. The Maven Executable should be available in the Path. This can be confirmed by running the command mvn -version from Terminal/Command Prompt.
+3. TIBCO Flogo® Extension for Visual Studio Code (1.2.0 and above) should be installed or a VSIX package (.vsix) file specific to your operating system should be downloaded.
