@@ -22,6 +22,7 @@
 |saveActivityInputOutput|true or false|site|This field when set to true capture the activity input and output for each test case run. Note that if your activity input or output contain any sensitive data then that will also be captured as part of it. You can see the input and output as part of the **Activity IO Report.html** in the site folder |
 |deploymentTarget|tibco-platform|package|If the deployment target is set to **tibco-platform** then the deployment artifact for tibco platform will be generated as part of package phase. The file created will be a zip file which can be imported in the Tibco platform though Control Plane UI or Flogo Capability Data Plane Platform API|
 |tibcoPlatformBuildTags|Comma seperated tags|package|The tags defined here will be added to the Flogo App build deployed in the Tibco Platform|
+|customFQImage|Comma seperated tags|package|The tags defined here will be added to the Flogo App build deployed in the Tibco Platform|
 
 
 
