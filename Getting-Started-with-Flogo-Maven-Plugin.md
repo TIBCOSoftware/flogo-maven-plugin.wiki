@@ -9,7 +9,7 @@ To get started with the Flogo Maven plugin
 *  mvn site - This will generate the reports.
 *  mvn package - This will generate the Tibco Platform Build zip file if the deploymentTarget is set to tibco-platform 
 
-Note:- Maven does not support cross-compilation natively, as it is designed to compile code for the platform it's running on.
+**Note:- Maven does not support cross-compilation natively, as it is designed to compile code for the platform it's running on.**
 
 # Changing the properties
 
