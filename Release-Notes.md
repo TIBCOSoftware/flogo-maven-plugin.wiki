@@ -1,3 +1,9 @@
+
+## V-1.0.3
+### Enhancements:
+* Support for license enforcement for Flogo apps.
+
+
 ## V-1.0.2
 ### Enhancements:
 * [#7](https://github.com/TIBCOSoftware/flogo-maven-plugin/issues/7) - The generated .zip is not attached as an output artifact
