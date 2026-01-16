@@ -23,7 +23,7 @@
 |deploymentTarget|tibco-platform|package|If the deployment target is set to **tibco-platform** then the deployment artifact for tibco platform will be generated as part of package phase. The file created will be a zip file which can be imported in the Tibco platform though Control Plane UI or Flogo Capability Data Plane Platform API|
 |tibcoPlatformBuildTags|Comma seperated tags|package|The tags defined here will be added to the Flogo App build deployed in the Tibco Platform|
 |customFQImage|Fully Qualified Custom Container Image Name|package|Specifies the fully qualified custom container image (including registry, namespace, and tag) to be packaged in the deployment ZIP for deploying the Flogo app to the TIBCO Platform.|
-
+|licenseFile|Path to the license File|compile| If the license file is provided then it will be embedded in the binary. Note that this is special case for supporting serverless application. Keep the value as empty if its not required. It is recommended to pass the license file by environment variable or volume mounts when running the Flogo binary|
 
 
 
