@@ -7,7 +7,7 @@ To get started with the Flogo Maven plugin
 *  mvn compile - This will generate the Flogo binary in the target folder.
 *  mvn test - This will run the unit tests defined in the .flogotest file for the App.
 *  mvn site - This will generate the reports.
-*  mvn package - This will generate the Tibco Platform Build zip file if the deploymentTarget is set to tibco-platform 
+*  mvn package - This will generate the Tibco Platform Build zip file in the target folder when the deploymentTarget is set to tibco-platform 
 
 **Note:- Maven does not support cross-compilation natively, as it is designed to compile code for the platform it's running on.**
 
